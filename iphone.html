@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./icones/favicon-64.png" />
+    <!-- O iPhone usa este ícone e este nome quando o app vai para a tela inicial -->
+    <link rel="apple-touch-icon" href="./icones/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Bora.te.Bora" />
+    <meta name="theme-color" content="#BFE9D0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Suas viagens num lugar só: roteiro, gastos divididos e documentos." />
+    <title>Bora.te.Bora</title>
+    <!-- O modo escuro entra antes de a tela ser desenhada, para ela não piscar -->
+    <script>
+      try {
+        if (localStorage.getItem('bora.tema') === 'escuro') {
+          document.documentElement.dataset.tema = 'escuro'
+          document.querySelector('meta[name="theme-color"]').content = '#06301F'
+        }
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-C9nQwc6K.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CezdsHUO.css">
+  <meta name="apple-mobile-web-app-capable" content="yes"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
